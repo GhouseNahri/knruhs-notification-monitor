@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-29T10:39:12.608656+00:00",
+  "last_checked_utc": "2026-11-29T18:54:10.770322+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1266,6 +1266,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_after_P3.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_spot.pdf": {
+      "first_seen_utc": "2026-11-29T18:54:10.770322+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_spot.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/NOT-ELIGIBLE-MD-AYURVEDA.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
@@ -1321,6 +1326,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-SPOT-ADMISSION-NOTIFICATION-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-CQ-SPOT-VACANT-SEATS.pdf": {
+      "first_seen_utc": "2026-11-29T18:54:10.770322+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-CQ-SPOT-VACANT-SEATS.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-MQ-College_Wise_P4.pdf": {
       "first_seen_utc": "2026-11-26T12:42:45.976168+00:00",
       "title": "View Document",
@@ -1357,6 +1367,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "7b15db90e079e53f867fc2d05a5b10741dab239e7373a46206e1b356e111c486",
+  "page_hash": "8939ae65043dceb90cf50043701ea9ae006f44ad3c43b4c04d2d36f417fba7ca",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
