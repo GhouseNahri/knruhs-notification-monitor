@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-11-30T23:37:35.601789+00:00",
+  "last_checked_utc": "2026-12-01T12:18:40.672427+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -135,6 +135,11 @@
       "first_seen_utc": "2026-11-28T13:29:22.267613+00:00",
       "title": "267",
       "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=267"
+    },
+    "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=268": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "268",
+      "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=268"
     },
     "https://www.knruhs.telangana.gov.in/exam-notifications/": {
       "first_seen_utc": "2026-10-16T10:20:06.337974+00:00",
@@ -1151,6 +1156,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-EXERCISING-WEB-OPTIONS-FOR-SECOND-PHASE-OF-COUNSELLING.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-FREE-EXIT.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-FREE-EXIT.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-VACANCIES-FOR-SECOND-PHASE-OF-COUNSELLING.pdf": {
       "first_seen_utc": "2026-11-24T06:28:00.676249+00:00",
       "title": "View Document",
@@ -1241,6 +1251,16 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-ELIGIBLE.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-FML.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-FML.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-NOT-ELIGIBLE-FINAL.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-NOT-ELIGIBLE-FINAL.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMEO-MQ.pdf": {
       "first_seen_utc": "2026-11-28T13:29:22.267613+00:00",
       "title": "View Document",
@@ -1251,6 +1271,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-AIQ-P1.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-FML.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-FML.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEOPATHY-ELIGIBLE.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
@@ -1260,6 +1285,11 @@
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-ELIGIBLE.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-FML.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-FML.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_after_P3.pdf": {
       "first_seen_utc": "2026-11-25T20:42:54.802353+00:00",
@@ -1295,6 +1325,16 @@
       "first_seen_utc": "2026-11-18T10:38:05.911390+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-AIQ-WEBOPTIONS-NOTIFICATION-2026-27.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-FIRST-PHASE-WEB-SIGNED_removed.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-FIRST-PHASE-WEB-SIGNED_removed.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-PWD-LIST-26-27.pdf": {
+      "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-PWD-LIST-26-27.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PWD-Notification.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
@@ -1367,6 +1407,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "8939ae65043dceb90cf50043701ea9ae006f44ad3c43b4c04d2d36f417fba7ca",
+  "page_hash": "5c5dccf3d5b193a8a400796f1d8ae28fb9ff18dfeab154880032a6ccdb6ae141",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
