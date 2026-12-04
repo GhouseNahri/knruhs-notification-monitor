@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-04T08:25:34.286000+00:00",
+  "last_checked_utc": "2026-12-04T17:19:47.518637+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1336,6 +1336,16 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_spot.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-NOTIFICATION-2026-27.pdf": {
+      "first_seen_utc": "2026-12-04T17:19:47.518637+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-NOTIFICATION-2026-27.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROSPECTUS-2026-27.pdf": {
+      "first_seen_utc": "2026-12-04T17:19:47.518637+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROSPECTUS-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/NOT-ELIGIBLE-MD-AYURVEDA.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
@@ -1467,6 +1477,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "fab586335b72fa01f1d8e8d63e65350c90ef3a18553043099db4c63a38411fe9",
+  "page_hash": "be46a27cc963dbd4e610d89d38724c7085744776ad92245133fd65e82df864d6",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
