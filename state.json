@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-05T07:54:59.598349+00:00",
+  "last_checked_utc": "2026-12-05T17:15:38.540513+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1266,6 +1266,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-VACANCIES-FOR-SECOND-PHASE-OF-COUNSELLING.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-PG-AYUSH-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-PROVISIONAL-ALLOTMENTS-IN-FIRST-PHASE-OF-COUNSELLING.pdf": {
+      "first_seen_utc": "2026-12-05T17:15:38.540513+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-PG-AYUSH-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-PROVISIONAL-ALLOTMENTS-IN-FIRST-PHASE-OF-COUNSELLING.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-AYURVEDA-CORRIGENDUM-TO-FINAL-MERIT-LIST-PMT.pdf": {
       "first_seen_utc": "2026-12-03T13:32:53.084063+00:00",
       "title": "View Document",
@@ -1406,6 +1411,16 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PMT-MD-UNANI-2026-27-dec-1-1.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-ELIGIBLE.pdf": {
+      "first_seen_utc": "2026-12-05T17:15:38.540513+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-ELIGIBLE.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-NOT-ELIGIBLE.pdf": {
+      "first_seen_utc": "2026-12-05T17:15:38.540513+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PROVISIONAL-MERIT-LIST-2026-27-NOT-ELIGIBLE.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PWD-Notification.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
@@ -1477,6 +1492,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "be46a27cc963dbd4e610d89d38724c7085744776ad92245133fd65e82df864d6",
+  "page_hash": "570aa2ca894c38cfaeb61b2bd1be6fcd56e4f9f235a220426f31e647d1a47688",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
