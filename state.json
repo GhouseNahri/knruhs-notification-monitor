@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T02:51:15.556598+00:00",
+  "last_checked_utc": "2026-12-07T13:37:35.241191+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -991,6 +991,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-BPT-AND-MLT-PWD-NOTIFICATION-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-PWD-RESULTS-2026-27.pdf": {
+      "first_seen_utc": "2026-12-07T13:37:35.241191+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-PWD-RESULTS-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-COURSE-SPOT-ADMISSION-NOTIFICATION-2026-27.pdf": {
       "first_seen_utc": "2026-11-28T13:29:22.267613+00:00",
       "title": "View Document",
@@ -1502,6 +1507,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "1fd29daf4b0c06998f38966fbf494365577ce61c6cda58aa59ac4f795ac03731",
+  "page_hash": "ad8830822a147e0ebc2db5a95dcd8b9f12635c97b0754b009088832b3a65d14c",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
