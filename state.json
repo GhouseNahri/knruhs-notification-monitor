@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-07T13:37:35.241191+00:00",
+  "last_checked_utc": "2026-12-08T03:13:00.408239+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1396,6 +1396,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-PWD-LIST-26-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-CQ-College_Wise_P1_DEC-7-2026.pdf": {
+      "first_seen_utc": "2026-12-08T03:13:00.408239+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-CQ-College_Wise_P1_DEC-7-2026.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PMT-MD-AYURVEDA-2026-27-december-1-2026-changed.pdf": {
       "first_seen_utc": "2026-12-02T11:13:22.402021+00:00",
       "title": "View Document",
@@ -1507,6 +1512,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "ad8830822a147e0ebc2db5a95dcd8b9f12635c97b0754b009088832b3a65d14c",
+  "page_hash": "4aab412407ff185d74a6cc7a9edbdc1961159eb1e0a80502badfd29860736e5a",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
