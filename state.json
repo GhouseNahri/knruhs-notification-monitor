@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-11T10:19:29.625712+00:00",
+  "last_checked_utc": "2026-12-12T03:39:21.531823+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -155,6 +155,11 @@
       "first_seen_utc": "2026-12-10T19:50:27.987550+00:00",
       "title": "271",
       "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=271"
+    },
+    "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=272": {
+      "first_seen_utc": "2026-12-12T03:39:21.531823+00:00",
+      "title": "272",
+      "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=272"
     },
     "https://www.knruhs.telangana.gov.in/exam-notifications/": {
       "first_seen_utc": "2026-10-16T10:20:06.337974+00:00",
@@ -1046,6 +1051,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/CQ-Vacancies_for_P5.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P1-2.pdf": {
+      "first_seen_utc": "2026-12-12T03:39:21.531823+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P1-2.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3.pdf": {
       "first_seen_utc": "2026-11-17T10:47:33.909518+00:00",
       "title": "View Document",
@@ -1190,6 +1200,11 @@
       "first_seen_utc": "2026-11-25T11:46:58.388977+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-ADDENDUM-TO-MERIT-LIST2.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-MOP-UP-PHASE-OF-COUNSELING-FOR-IN-SERVICE-CANDIDATES.pdf": {
+      "first_seen_utc": "2026-12-12T03:39:21.531823+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-MOP-UP-PHASE-OF-COUNSELING-FOR-IN-SERVICE-CANDIDATES.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-SECOND-PHASE-OF-COUNSELLING.pdf": {
       "first_seen_utc": "2026-11-25T11:46:58.388977+00:00",
@@ -1416,6 +1431,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-UNANI-P2-MATRIX.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-NOTIFICATON.pdf": {
+      "first_seen_utc": "2026-12-12T03:39:21.531823+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MPT-ENTRANCE-TEST-NOTIFICATON.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MQ-Vacancies_after_P3.pdf": {
       "first_seen_utc": "2026-11-25T20:42:54.802353+00:00",
       "title": "View Document",
@@ -1627,6 +1647,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "48929c46421819102249ad6f12d3a5d82bdd70b26e27786b3293e792e26351ef",
+  "page_hash": "a3b052740b20951dafc43b77944a1256e152b2243130baa86f1bf3f667ce51e9",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
