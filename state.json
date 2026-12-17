@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-17T03:17:33.298832+00:00",
+  "last_checked_utc": "2026-12-17T10:25:12.349372+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -170,6 +170,11 @@
       "first_seen_utc": "2026-12-16T16:06:17.254419+00:00",
       "title": "274",
       "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=274"
+    },
+    "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=275": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "275",
+      "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=275"
     },
     "https://www.knruhs.telangana.gov.in/exam-notifications/": {
       "first_seen_utc": "2026-10-16T10:20:06.337974+00:00",
@@ -1041,6 +1046,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-SEAT-MATRIX-2026-27-2.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_1_Not_Reported_17-12-2026.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_1_Not_Reported_17-12-2026.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-COURSE-SPOT-ADMISSION-NOTIFICATION-2026-27.pdf": {
       "first_seen_utc": "2026-11-28T13:29:22.267613+00:00",
       "title": "View Document",
@@ -1061,6 +1071,21 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-MQ-VACANT-SEATS-FOR-ADDITONAL-STRAY.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-MQ-Vacancies_FOR_SPECIAL-STRAY_P7.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-MQ-Vacancies_FOR_SPECIAL-STRAY_P7.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS_MQ_FML_17-12-2026.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS_MQ_FML_17-12-2026.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-BSC-MLT-AND-BSC-AHS-SECOND-PHASE-NOTIFICATION-FOR-WEB-OPTIONS-2026-27.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-BSC-MLT-AND-BSC-AHS-SECOND-PHASE-NOTIFICATION-FOR-WEB-OPTIONS-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-FIRST-PHASE-REPORTING-EXTENSION-NOTIFICATION-2026-27.pdf": {
       "first_seen_utc": "2026-12-15T11:37:59.469824+00:00",
       "title": "View Document",
@@ -1070,6 +1095,11 @@
       "first_seen_utc": "2026-12-08T14:35:16.186608+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-FIRST-PHASE-WEB-OPTIONS-NOTIFICATION-2026-27.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BSc-AHS-AND-BPT-SEAT-MATRIX-2026-27.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BSc-AHS-AND-BPT-SEAT-MATRIX-2026-27.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/CQ-College_Wise_P5.pdf": {
       "first_seen_utc": "2026-11-26T12:42:45.976168+00:00",
@@ -1691,6 +1721,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-MQ-NOTIFICATION-ADDITIONAL-STRAY-VACANCY-PHASE-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-MQ-NOTIFICATION-SPECIAL-STRAY-VACANCY-PHASE-2026-27.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-MQ-NOTIFICATION-SPECIAL-STRAY-VACANCY-PHASE-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-MQ-NOTIFICATION-STRAY-VACANCY-PHASE-2026-27.pdf": {
       "first_seen_utc": "2026-11-25T20:42:54.802353+00:00",
       "title": "View Document",
@@ -1741,6 +1776,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG_MQ_Phase_4_Not_Reported_28-11-2026.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2.pdf": {
+      "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4-4.pdf": {
       "first_seen_utc": "2026-11-17T10:47:33.909518+00:00",
       "title": "View Document",
@@ -1772,6 +1812,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "89beafbad054c2c1f5ad684768410c24d3fad8f99c03ffc6c60870e24847b941",
+  "page_hash": "d414b0511cdf5dc77ca81d33f811779abdb05acf5bad0a3a8151292410c4ed2c",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
