@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-18T00:47:46.285662+00:00",
+  "last_checked_utc": "2026-12-18T06:41:15.080521+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1556,6 +1556,16 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROSPECTUS-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-ELIGIBLE.pdf": {
+      "first_seen_utc": "2026-12-18T06:41:15.080521+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-ELIGIBLE.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-NOT-ELIGIBLE.pdf": {
+      "first_seen_utc": "2026-12-18T06:41:15.080521+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PROVISIONAL-MERIT-LIST-NOT-ELIGIBLE.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-PWD-CANDIDATES-LIST-2026-27.pdf": {
       "first_seen_utc": "2026-12-16T05:15:38.178286+00:00",
       "title": "View Document",
@@ -1817,6 +1827,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "081877dea51f21f0d43cb78438b50ed9cfc74d2612e6aaa14acd1bf077356461",
+  "page_hash": "c85a06a871f2f7ffda6046835339d60259be8f02e99a5843a7e6926e0d0cd536",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
