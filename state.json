@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-23T07:44:51.194661+00:00",
+  "last_checked_utc": "2026-12-23T15:15:08.584467+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1726,6 +1726,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-free-exit-notification-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQCollege_wise_P3_Re.pdf": {
+      "first_seen_utc": "2026-12-23T15:15:08.584467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQCollege_wise_P3_Re.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-FIRST-PHASE-WEB-SIGNED_removed.pdf": {
       "first_seen_utc": "2026-12-01T12:18:40.672427+00:00",
       "title": "View Document",
@@ -1755,6 +1760,11 @@
       "first_seen_utc": "2026-12-08T03:13:00.408239+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-CQ-College_Wise_P1_DEC-7-2026.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-MQ-College_Wise_P3-Copy.pdf": {
+      "first_seen_utc": "2026-12-23T15:15:08.584467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-MQ-College_Wise_P3-Copy.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-MQ-Vacancies_for_P3.pdf": {
       "first_seen_utc": "2026-12-21T17:57:03.408875+00:00",
@@ -1947,6 +1957,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "a81d856db6f6fe7638850263dcd742a33234d4b04165d485c9907762bb190144",
+  "page_hash": "1404388ec19ed75fae90c00b72e3b0766c86e665bf8e41d2f5212d3b710c0295",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
