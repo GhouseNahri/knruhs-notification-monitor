@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-24T07:28:38.547691+00:00",
+  "last_checked_utc": "2026-12-24T15:02:52.592133+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1061,6 +1061,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_1_Not_Reported_17-12-2026.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf": {
+      "first_seen_utc": "2026-12-24T15:02:52.592133+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_2_Not_Reported_24-12-2026.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BHMS-COURSE-SPOT-ADMISSION-NOTIFICATION-2026-27.pdf": {
       "first_seen_utc": "2026-11-28T13:29:22.267613+00:00",
       "title": "View Document",
@@ -1111,6 +1116,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-FIRST-PHASE-WEB-OPTIONS-NOTIFICATION-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-Notification-for-Mop-Up-phase-web-options-2026-27.pdf": {
+      "first_seen_utc": "2026-12-24T15:02:52.592133+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-Notification-for-Mop-Up-phase-web-options-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BSc-AHS-AND-BPT-SEAT-MATRIX-2026-27.pdf": {
       "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
       "title": "View Document",
@@ -1140,6 +1150,11 @@
       "first_seen_utc": "2026-11-17T10:47:33.909518+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_wise_P1_with_Service.pdf": {
+      "first_seen_utc": "2026-12-24T15:02:52.592133+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_wise_P1_with_Service.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-BDS-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-ADDITIONAL-SPECIAL-STRAY-VACANCY-PHASE-OF-COUNSELLING.pdf": {
       "first_seen_utc": "2026-11-26T12:42:45.976168+00:00",
@@ -1916,6 +1931,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P3.pdf": {
+      "first_seen_utc": "2026-12-24T15:02:52.592133+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P3.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4-4.pdf": {
       "first_seen_utc": "2026-11-17T10:47:33.909518+00:00",
       "title": "View Document",
@@ -1957,6 +1977,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "1404388ec19ed75fae90c00b72e3b0766c86e665bf8e41d2f5212d3b710c0295",
+  "page_hash": "197814e7853a015ae434bdf329ed05f8d18a4f49ff9e24cb2b8c640b5869a4bd",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
