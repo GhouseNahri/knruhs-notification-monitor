@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-26T06:45:19.629061+00:00",
+  "last_checked_utc": "2026-12-26T13:48:24.969600+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -185,6 +185,11 @@
       "first_seen_utc": "2026-12-22T15:02:25.540535+00:00",
       "title": "277",
       "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=277"
+    },
+    "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=278": {
+      "first_seen_utc": "2026-12-26T13:48:24.969600+00:00",
+      "title": "278",
+      "url": "https://www.knruhs.telangana.gov.in/admission-notification/?results_page=278"
     },
     "https://www.knruhs.telangana.gov.in/exam-notifications/": {
       "first_seen_utc": "2026-10-16T10:20:06.337974+00:00",
@@ -1121,6 +1126,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLS-AHS-Notification-for-Mop-Up-phase-web-options-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLT-AND-AHS-FREE-EXIT-NOTIFICATION-2026-27.pdf": {
+      "first_seen_utc": "2026-12-26T13:48:24.969600+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BPT-MLT-AND-AHS-FREE-EXIT-NOTIFICATION-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/BSc-AHS-AND-BPT-SEAT-MATRIX-2026-27.pdf": {
       "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
       "title": "View Document",
@@ -1145,6 +1155,11 @@
       "first_seen_utc": "2026-12-19T13:17:13.226402+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P2.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3-1.pdf": {
+      "first_seen_utc": "2026-12-26T13:48:24.969600+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3-1.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_Wise_P3.pdf": {
       "first_seen_utc": "2026-11-17T10:47:33.909518+00:00",
@@ -1987,6 +2002,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "1c8d30f78d6a9e35b0275c888bbdf14d129b93795650b0e32583d56064e9d3f5",
+  "page_hash": "fe05bc063a4833f8daa9bdda48e7a2238bb8d801826498bd6183e1463ba71917",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
