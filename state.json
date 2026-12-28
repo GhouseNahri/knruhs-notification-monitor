@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-28T08:19:24.487449+00:00",
+  "last_checked_utc": "2026-12-28T19:22:15.492471+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1546,6 +1546,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-MQ-PHASE-3-NOTIFICATION-2026-27-sd.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-MQ-PHASE-4-NOTIFICATION-2026-27.pdf": {
+      "first_seen_utc": "2026-12-28T19:22:15.492471+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-MQ-PHASE-4-NOTIFICATION-2026-27.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MD-HOMOEO-P2-MATRIX.pdf": {
       "first_seen_utc": "2026-12-10T19:50:27.987550+00:00",
       "title": "View Document",
@@ -1761,6 +1766,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-SECOND-phase-web-options-notification-2026-27-SD.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-Stray-Vacancy-phase-web-options-notification-2026-27-1.pdf": {
+      "first_seen_utc": "2026-12-28T19:22:15.492471+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-Stray-Vacancy-phase-web-options-notification-2026-27-1.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/PG-AYUSH-CQ-free-exit-notification-2026-27.pdf": {
       "first_seen_utc": "2026-12-18T13:26:22.789489+00:00",
       "title": "View Document",
@@ -1966,6 +1976,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4-4.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4.pdf": {
+      "first_seen_utc": "2026-12-28T19:22:15.492471+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P4.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/md-homoeo-mq-nr-p1.pdf": {
       "first_seen_utc": "2026-12-14T14:17:22.730278+00:00",
       "title": "View Document",
@@ -1996,12 +2011,17 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-p2-provisonal-allotments-web.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-p4-vacant-seats-DEC-28-2026.pdf": {
+      "first_seen_utc": "2026-12-28T19:22:15.492471+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/pg-ayush-p4-vacant-seats-DEC-28-2026.pdf"
+    },
     "https://www.telangana.gov.in/downloads/calendar-2026/0/": {
       "first_seen_utc": "2026-10-16T10:20:06.337968+00:00",
       "title": "University Calendar",
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "fe05bc063a4833f8daa9bdda48e7a2238bb8d801826498bd6183e1463ba71917",
+  "page_hash": "a5d1d3ff89a6d771151acdc1cde2b011d7d77d94eed009d89209c4be37c6815e",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
