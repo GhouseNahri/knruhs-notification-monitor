@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-31T00:07:17.950532+00:00",
+  "last_checked_utc": "2026-12-31T06:33:27.807879+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1066,6 +1066,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/AHS-SEAT-MATRIX-2026-27-2.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied-extension-stray.pdf": {
+      "first_seen_utc": "2026-12-31T06:33:27.807879+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied-extension-stray.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Allied_HS_2026-_Phase_1_Not_Reported_17-12-2026.pdf": {
       "first_seen_utc": "2026-12-17T10:25:12.349372+00:00",
       "title": "View Document",
@@ -2062,6 +2067,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "c8a9762570e7a04350cecc579d64540536d2fda7ed6d8085e03efaa660977b26",
+  "page_hash": "48139a3c77b07e30b39b53d484fd0aa22e7050aed6f54e1a30fb1014160f2237",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
