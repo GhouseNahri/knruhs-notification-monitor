@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2027-01-01T09:51:28.443467+00:00",
+  "last_checked_utc": "2027-01-01T18:16:14.863366+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1396,6 +1396,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-FREE-EXIT.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf": {
+      "first_seen_utc": "2027-01-01T18:16:14.863366+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-REGARDING-FREE-EXIT.pdf": {
       "first_seen_utc": "2026-12-08T14:35:16.186608+00:00",
       "title": "View Document",
@@ -1480,6 +1485,11 @@
       "first_seen_utc": "2026-11-18T19:07:16.857782+00:00",
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-EXERCISING-WEBOPTIONS-FOR-FIRST-PHASE-OF-COUNSELLING.pdf"
+    },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf": {
+      "first_seen_utc": "2027-01-01T18:16:14.863366+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-NOTIFICATION-FOR-REGISTRATION-OF-CANDIDATES-FOR-ADMISSION-AFTER-REVISION-OF-NEET-PG-2026-CUT-OFF-SCORE.pdf"
     },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-MEDICAL-PG-DEGREE-DIPLOMA-ADMISSIONS-UNDER-MANAGEMENT-QUOTA-FOR-THE-AY-2026-27-SEAT-MATRIX-FOR-FIRST-PHASE-OF-COUNSELLING.pdf": {
       "first_seen_utc": "2026-11-18T19:07:16.857782+00:00",
@@ -2087,6 +2097,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "00734624d60684aef1ce4fa1d16321c472db34c7f6eab51fbfb2bb9b9542446e",
+  "page_hash": "1c5d2c249933516aaed957284617bc5e57ca767bdab1eee63970f4edb65d6ece",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
