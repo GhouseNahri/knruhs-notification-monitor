@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2027-01-01T02:02:59.510835+00:00",
+  "last_checked_utc": "2027-01-01T09:51:28.443467+00:00",
   "notices": {
     "https://www.knruhs.telangana.gov.in/admission-notification/": {
       "first_seen_utc": "2026-10-16T10:20:06.337963+00:00",
@@ -1201,6 +1201,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/College_wise_P1_with_Service.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-ADMISSIONS-INTO-MSC-NURSING-COURSE-SECOND-PHASE-NOTIFICATION-FOR-WEB-OPTIONS-2025-26-1.pdf": {
+      "first_seen_utc": "2027-01-01T09:51:28.443467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-ADMISSIONS-INTO-MSC-NURSING-COURSE-SECOND-PHASE-NOTIFICATION-FOR-WEB-OPTIONS-2025-26-1.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/KNRUHS-BDS-ADMISSIONS-UNDER-COMPETENT-AUTHORITY-QUOTA-FOR-THE-AY-2026-27-COLLEGE-WISE-ALLOTMENTS-IN-ADDITIONAL-SPECIAL-STRAY-VACANCY-PHASE-OF-COUNSELLING.pdf": {
       "first_seen_utc": "2026-11-26T12:42:45.976168+00:00",
       "title": "View Document",
@@ -1731,6 +1736,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SEAT-MATRIX-MALE-2026-27.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SERVICE-SEAT-MATRIX-2026-27-P2-1.pdf": {
+      "first_seen_utc": "2027-01-01T09:51:28.443467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/MSC-NURSING-SERVICE-SEAT-MATRIX-2026-27-P2-1.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/NOT-ELIGIBLE-MD-AYURVEDA.pdf": {
       "first_seen_utc": "2026-11-27T14:12:16.415716+00:00",
       "title": "View Document",
@@ -1921,6 +1931,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Ayush_2026_MQ_nr_.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Paramedical_2026_M.Sc_Nursing_Phase_1_Not_Reported_29-12-2026.pdf": {
+      "first_seen_utc": "2027-01-01T09:51:28.443467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/TS_PG_Paramedical_2026_M.Sc_Nursing_Phase_1_Not_Reported_29-12-2026.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/UG-AYUSH-ALL-PHASES-WEBSITE.pdf": {
       "first_seen_utc": "2026-12-19T13:17:13.226402+00:00",
       "title": "View Document",
@@ -2006,6 +2021,11 @@
       "title": "View Document",
       "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2.pdf"
     },
+    "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2_NS.pdf": {
+      "first_seen_utc": "2027-01-01T09:51:28.443467+00:00",
+      "title": "View Document",
+      "url": "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P2_NS.pdf"
+    },
     "https://www.knruhs.telangana.gov.in/wp-content/uploads/notifications/Vacancies_for_P3.pdf": {
       "first_seen_utc": "2026-12-24T15:02:52.592133+00:00",
       "title": "View Document",
@@ -2067,6 +2087,6 @@
       "url": "https://www.telangana.gov.in/downloads/calendar-2026/0/"
     }
   },
-  "page_hash": "a811b691c3c88de45ee872013d9c4f021a41c3b0ec1794995cd70ab8b4ebd971",
+  "page_hash": "00734624d60684aef1ce4fa1d16321c472db34c7f6eab51fbfb2bb9b9542446e",
   "target_url": "https://www.knruhs.telangana.gov.in/admission-notification/"
 }
